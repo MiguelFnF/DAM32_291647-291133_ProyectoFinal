@@ -3,9 +3,12 @@ import { View, TouchableOpacity, Text } from 'react-native';
 import { Ionicons, Entypo, FontAwesome5 } from '@expo/vector-icons';
 import styles from '../styles';
 
-export default function TabBar({ screen, setScreen }) {
+export default function TabBar({ screen, setScreen, darkMode }) {
+  const bgColor = darkMode ? '#2a2a2a' : '#FFFFFF';
+  const borderColor = darkMode ? '#3a3a3a' : '#E6EEF9';
+
   return (
-    <View style={styles.tabBar}>
+    <View style={[styles.tabBar, { backgroundColor: bgColor, borderTopColor: borderColor }]}>
       <TouchableOpacity style={styles.tabItem} onPress={() => setScreen('home')}>
         <Ionicons name="home" size={24} color={screen === 'home' ? '#2B7ED1' : '#9B9B9B'} />
         <Text style={screen === 'home' ? styles.tabTextActive : styles.tabText}>Inicio</Text>

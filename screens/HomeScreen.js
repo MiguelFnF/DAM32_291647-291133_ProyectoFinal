@@ -3,7 +3,7 @@ import { View, Text, TouchableOpacity, Image } from 'react-native';
 import { MaterialCommunityIcons, Entypo } from '@expo/vector-icons';
 import styles from '../styles';
 
-export default function HomeScreen({ setScreen }) {
+export default function HomeScreen({ setScreen, darkMode }) {
   return (
     <>
       <View style={styles.header}>
