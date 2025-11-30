@@ -20,9 +20,9 @@ export default StyleSheet.create({
   },
   // logo un poco más grande en home
   logoLarge: {
-    width: 180,
-    height: 60,
-    marginTop: 6,
+    width: 120,
+    height: 44,
+    marginTop: 4,
   },
 
   // Nuevo diseño home
@@ -33,12 +33,12 @@ export default StyleSheet.create({
     gap: 14,
   },
   homeCard: {
-    width: '100%',
+    width: '95%',
     backgroundColor: '#EAF4FF',
     borderRadius: 20,
     paddingVertical: 18,
     paddingHorizontal: 18,
-    marginBottom: 14,
+    marginBottom: 6,
     alignItems: 'center',
     justifyContent: 'center',
     flexDirection: 'column',
